@@ -1,0 +1,20 @@
+[
+  {
+    "id": "D731",
+    "owner": "u1",
+    "model": "K31",
+    "status": "delivered"
+  },
+  {
+    "id": "D842",
+    "owner": "u1",
+    "model": "K46",
+    "status": "in_transit"
+  },
+  {
+    "id": "D953",
+    "owner": "u2",
+    "model": "K46",
+    "status": "delivered"
+  }
+]

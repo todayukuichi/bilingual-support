@@ -1,0 +1,74 @@
+[
+  {
+    "id": "A1",
+    "model": "K31",
+    "language": "zh",
+    "title": "蓝牙连接步骤",
+    "text": "K31 使用蓝牙连接手机。开启蓝牙后，在设备列表中点「附近的打印机」，选中 K31 并确认。",
+    "version": "sample-v1"
+  },
+  {
+    "id": "A2",
+    "model": "K31",
+    "language": "zh",
+    "title": "纸仓检查 · E04",
+    "text": "K31 报 E04 时纸仓中没有标签卷。放入新卷并合上盖子，点「继续打印」。若仍有提示请联系支持人员。",
+    "version": "sample-v1"
+  },
+  {
+    "id": "A3",
+    "model": "K31",
+    "language": "zh",
+    "title": "标签宽度选择",
+    "text": "K31 可以使用两种规格的纸卷，窄版为 12 毫米，标准版为 15 毫米。宽版 18 毫米不适用。",
+    "version": "sample-v1"
+  },
+  {
+    "id": "B1",
+    "model": "K46",
+    "language": "ja",
+    "title": "Wi-Fi 接続の準備",
+    "text": "K46 の接続には 2.4 GHz の Wi-Fi を使います。Bluetooth は利用できません。スマホを同じネットワークにつなぎ、機器一覧で K46 を登録します。",
+    "version": "sample-v1"
+  },
+  {
+    "id": "B2",
+    "model": "K46",
+    "language": "ja",
+    "title": "E04 と用紙設定",
+    "text": "K46 の E04 はラベル幅の設定エラーです。ロールの外箱に記載された幅を確認し、印刷画面で同じ幅を指定して再試行してください。",
+    "version": "sample-v1"
+  },
+  {
+    "id": "B3",
+    "model": "K46",
+    "language": "ja",
+    "title": "ラベル幅の選び方",
+    "text": "K46 には標準の 15 mm と幅広の 18 mm が使えます。細い 12 mm には対応していません。",
+    "version": "sample-v1"
+  },
+  {
+    "id": "S1",
+    "model": "all",
+    "language": "zh",
+    "title": "申请与撤回",
+    "text": "先确认订单属于当前账号且已经签收。只有明确提出换货才准备草稿。客服确认后登记为待审核，不能承诺获批。明确撤回后原草稿失效。",
+    "version": "sample-v1"
+  },
+  {
+    "id": "S2",
+    "model": "all",
+    "language": "zh",
+    "title": "资料使用范围",
+    "text": "型号不清时请对方核对机身铭牌。找不到对应说明时交由人工处理，不承诺费用、保修或退款。",
+    "version": "sample-v1"
+  },
+  {
+    "id": "S3",
+    "model": "all",
+    "language": "zh",
+    "title": "查单结果的处理",
+    "text": "无法核实订单时请客户检查账号和编号，不透露其他账号的信息。服务超时可重试。重复提交同一草稿只返回原工单。",
+    "version": "sample-v1"
+  }
+]

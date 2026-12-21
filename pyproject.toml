@@ -1,0 +1,13 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+filterwarnings = ["error::DeprecationWarning"]
+markers = ["browser: run real Chrome/Edge through Playwright"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["var", "dist", "wheelhouse"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP", "SIM", "RUF100"]
